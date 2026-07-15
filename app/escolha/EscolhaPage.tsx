@@ -13,7 +13,7 @@ import { alpha } from "@mui/material/styles";
 
 const TAGS = ["On-chain", "Lightning", "No-KYC", "Tor-Friendly"];
 
-export default function LandingPage() {
+export default function EscolhaPage() {
   return (
     <Box
       sx={{

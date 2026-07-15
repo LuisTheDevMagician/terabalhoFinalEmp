@@ -14,7 +14,7 @@ import FullscreenExitIcon from "@mui/icons-material/FullscreenExit";
 import HomeIcon from "@mui/icons-material/Home";
 import Link from "next/link";
 
-import pitchTheme from "./theme";
+import brandTheme from "../brandTheme";
 import { slides } from "./slides";
 import { SlideRenderer } from "./slideLayouts";
 import MempoolBackground from "./MempoolBackground";
@@ -72,7 +72,7 @@ export default function PitchDeck() {
   const slide = slides[index];
 
   return (
-    <ThemeProvider theme={pitchTheme}>
+    <ThemeProvider theme={brandTheme}>
       <Box
         sx={{ position: "relative", minHeight: "100vh", overflow: "hidden" }}
         onTouchStart={onTouchStart}
@@ -91,7 +91,7 @@ export default function PitchDeck() {
             py: 1.5,
           }}
         >
-          <IconButton component={Link} href="/" sx={{ color: "#93a4bd" }} aria-label="Voltar">
+          <IconButton component={Link} href="/escolha" sx={{ color: "#93a4bd" }} aria-label="Voltar">
             <HomeIcon />
           </IconButton>
           <Typography sx={{ color: "#93a4bd", fontWeight: 700, fontVariantNumeric: "tabular-nums" }}>

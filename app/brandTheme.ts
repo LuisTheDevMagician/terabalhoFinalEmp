@@ -2,9 +2,10 @@
 
 import { createTheme } from "@mui/material/styles";
 
-// Tema próprio da apresentação — azul/verde/tech. Isolado do tema raiz
+// Tema da marca Byte Market — azul/verde/tech. Isolado do tema raiz
 // (dark + laranja) que o /canvasmodel usa, via ThemeProvider aninhado.
-const pitchTheme = createTheme({
+// Usado pela home (mercados) e pela apresentação de pitch.
+const brandTheme = createTheme({
   palette: {
     mode: "dark",
     background: {
@@ -30,4 +31,4 @@ const pitchTheme = createTheme({
   },
 });
 
-export default pitchTheme;
+export default brandTheme;
